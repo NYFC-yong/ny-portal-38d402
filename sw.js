@@ -1,5 +1,5 @@
 // 남영 F&C 매출 동향 PWA Service Worker (Network-First: 월 마감 갱신 즉시 반영)
-const CACHE_NAME = 'nyfc-sales-pwa-202612091611';
+const CACHE_NAME = 'nyfc-sales-pwa-202612091619';
 const SHELL_ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
